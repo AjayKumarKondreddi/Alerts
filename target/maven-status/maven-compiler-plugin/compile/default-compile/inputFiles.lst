@@ -1,0 +1,8 @@
+C:\Slokam Technologies\MIcroServices\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\AlertsServiceApplication.java
+C:\Slokam Technologies\MIcroServices\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\controller\AlertsController.java
+C:\Slokam Technologies\MIcroServices\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\service\EmailSenderService.java
+C:\Slokam Technologies\MIcroServices\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\dto\TestEmailRequest.java
+C:\Slokam Technologies\MIcroServices\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\event\BookingAlertEvent.java
+C:\Slokam Technologies\MIcroServices\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\service\BookingAlertConsumer.java
+C:\Slokam Technologies\MIcroServices\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\config\KafkaConsumerConfig.java
+C:\Slokam Technologies\MIcroServices\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\config\SecurityConfig.java
